@@ -1,0 +1,16 @@
+﻿<UserControl x:Class="nevjegykezelo.Views.TorlesNezet"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel Margin="10">
+        <TextBlock Text="névjegy törlése" FontSize="18" FontWeight="Bold" Margin="0,0,0,10" />
+
+        <ListBox ItemsSource="{Binding Nevjegyek}"
+                 SelectedItem="{Binding Kivalasztott}"
+                 Margin="0,0,0,10" />
+
+        <Button Content="törlés"
+                Width="150"
+                Command="{Binding TorlesParancs}" />
+    </StackPanel>
+</UserControl>
